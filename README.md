@@ -1,5 +1,7 @@
 # After Hours Arcade · Blackout Trial
 
+**University project by Hasan Mohamed Othman** · Student ID **231004058**
+
 After Hours is a first-person 3D arcade for macOS and Windows. **Original** lets you explore the arcade and play AI Pac-Man, Tron, Battleship, and Connect 4. **Security** turns the arcade into a night shift. Keep the business running, identify impostors, and restore power when the breakers trip.
 
 ## Gameplay
